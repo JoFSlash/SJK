@@ -1211,7 +1211,7 @@ medal pictures carry their own labels in `vram` and crash reports.
   UTF-8: the KR main server no longer leaves you stuck on the loading screen (hub reports
   #319, #325).
 
-Milamber ([Milamber0](https://github.com/Milamber0)), contributor, has 4 pull requests merged
+Milamber ([Milamber0](https://github.com/Milamber0)), contributor, has 5 pull requests merged
 into SJK ([all of them](https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author%3AMilamber0)):
 
 - #156 See & share nameplates (`cg_nameplate`) replaces Share my bars: seeing nameplates shares
@@ -1227,6 +1227,9 @@ into SJK ([all of them](https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author
   cards, an editor of every field with undo and Revert, and new blade-skin effects (smoke,
   ribbons, sparks, crackle, flash, unrest, chroma by file), and the burn on a saber kill,
   which became the first finisher, Disintegrate (04/11/2026).
+- #466 entity numbers past 1023 (`jofents`): on a server whose `getinfo` offers them, SJK
+  asks for them and reads gamestates, snapshots and demos with 11-bit entity numbers;
+  every other server is joined exactly as before.
 
 Blackwolf1337 ([Blackwolf1337](https://github.com/Blackwolf1337)), contributor, has 3 pull
 requests merged into SJK

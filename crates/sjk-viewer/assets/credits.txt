@@ -601,11 +601,12 @@ link: Slash's pull requests | https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+
 
 [Milamber]
 github: Milamber0
-role: Contributor: 4 merged pull requests
+role: Contributor: 5 merged pull requests
 did: #156 See & share nameplates, settings to review on What's new, duel bars hidden
 did: #163 No hitch when a map remaps to a missing skin
 did: #194 JoF EternalJK in SJK chat: its icon, SJK chat said in All chat on JoF servers
 did: #348 The Saber Lab: a live blade-skin lab, builder and new blade effects
+did: #466 Entity numbers past 1023 from servers that offer them (jofents)
 link: Milamber's pull requests | https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author%3AMilamber0
 
 [Blackwolf1337]
