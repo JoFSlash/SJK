@@ -30,7 +30,16 @@ The site (site/assets/site.js, parseChangelog) reads the release headings,
 introductions and recap lines too.
 Add each release's notes here when it is tagged (docs/sjk.md "Releases").
 -->
-## Unreleased
+## 2026.1128.1 (Beta) | 28/11/2026
+
+Chat cards that stay put, a trade list that scrolls, and fixes across the HUD and scoreboards.
+
+> Chat: A click on a face in the online window pins that player's card, and a typed backslash is sent again.
+> Trading: The trade window lists every holocron and duplicate you can offer, and scrolls them.
+> Scoreboards: A big free for all stands centred, and the classic board knows the intermission again.
+> Players: Someone who joins with a large model no longer has an invisible blade.
+> HUD: Kill feed names, feat medals and the ground HUD draw right, and the lagometer has a Bare graph mode.
+> Big servers: SJK can read servers with more than 1024 entities, JoF's once it turns them on.
 
 - SJK chat: a click on a player's face (or row) in the who-is-online window pins their card, so Block, Whisper and Trade no longer vanish while the mouse moves to them; a click anywhere off the card lets it go _(Kushina, PR #465)_
 - Kill feed (`cg_killfeed`): with the classic HUD font (`cg_classicHudFont`) the names' last row of pixels is no longer cut off _(Kushina, PR #464)_
