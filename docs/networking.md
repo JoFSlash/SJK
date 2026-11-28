@@ -388,7 +388,7 @@ SJK's own server (`sjk-dedicated`, the server half of `sjk-game-jka`) stays at 3
 
 Protocol 26 sends an entity number in 10 bits (`GENTITYNUM_BITS`): 0 to 1021 are
 entities, 1022 is the world (`ENTITYNUM_WORLD`) and 1023 "none" (`ENTITYNUM_NONE`), which
-also ends a snapshot's entity list. Heimdall, JoF's server, and its JA+ can have up to 2047
+also ends a snapshot's entity list. JoF's server can have up to 2047
 entities, and send them to a client that asks, per connection. Without the
 negotiation nothing changes, bit for bit.
 
@@ -416,7 +416,7 @@ negotiation nothing changes, bit for bit.
   its own active entries; `vehTurnaroundIndex` only in the vehicle's, `duelIndex` not in
   it). Fields 10 bits wide that name no entity (`event`, `health`, `maxhealth`,
   `iModelScale`, `eFlags2`, the player's `events`, `externalEvent`, `standheight`,
-  `crouchheight`) keep 10 bits, as Heimdall's `ENTITYNUM_FIELD_BITS` marking does. 1022
+  `crouchheight`) keep 10 bits. 1022
   and 1023 keep their meaning; no real entity is numbered 1022, 1023 or 2047. What the
   client sends (user commands) is unchanged.
 - **Tables.** Every per-entity table in the client is sized `sjk_protocol::ENTITY_CAPACITY`
@@ -425,8 +425,8 @@ negotiation nothing changes, bit for bit.
   1023), never `>= 1022`, which would take entities from 1024 up for the world.
 - **`genericenemyindex`.** A thrown saber's owner (`owner + 1024`), a missile's or a
   trap's owner, and the seeker drone's time-versus-entity split are offset by the
-  *protocol's* 1024 on every connection, not by the table size: Heimdall leaves the field
-  alone and its game keeps the 1024.
+  *protocol's* 1024 on every connection, not by the table size: the server keeps the
+  1024 there too.
 - **Demos.** A demo recorded on a wide connection holds the wide format: its synthetic
   gamestate (`write_initial_gamestate`) writes its baselines wide, and the serverinfo it
   copies has the key. Demo playback reads the key alone (a demo has no connect). A stock

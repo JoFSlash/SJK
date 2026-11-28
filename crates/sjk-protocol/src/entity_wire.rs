@@ -2,8 +2,7 @@
 //!
 //! Protocol 26 sends an entity number in 10 bits (`GENTITYNUM_BITS`): numbers 0 to
 //! 1021 are entities, 1022 is the world and 1023 "none", which also ends a snapshot's
-//! entity list. A server that can have more entities (Heimdall, JoF's server, and its
-//! JA+) says so with `jofents\2048` in its `getinfo` answer, and a client that can
+//! entity list. A server that can have more entities (JoF's) says so with `jofents\2048` in its `getinfo` answer, and a client that can
 //! read them asks for them with `jofents=2048` in its connect userinfo. The server
 //! takes the key at connect for the whole connection and from then on sends that
 //! client, in its gamestate and snapshots:
