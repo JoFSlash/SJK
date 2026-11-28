@@ -1211,7 +1211,7 @@ medal pictures carry their own labels in `vram` and crash reports.
   UTF-8: the KR main server no longer leaves you stuck on the loading screen (hub reports
   #319, #325).
 
-Milamber ([Milamber0](https://github.com/Milamber0)), contributor, has 4 pull requests merged
+Milamber ([Milamber0](https://github.com/Milamber0)), contributor, has 5 pull requests merged
 into SJK ([all of them](https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author%3AMilamber0)):
 
 - #156 See & share nameplates (`cg_nameplate`) replaces Share my bars: seeing nameplates shares
@@ -1227,6 +1227,9 @@ into SJK ([all of them](https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author
   cards, an editor of every field with undo and Revert, and new blade-skin effects (smoke,
   ribbons, sparks, crackle, flash, unrest, chroma by file), and the burn on a saber kill,
   which became the first finisher, Disintegrate (04/11/2026).
+- #466 entity numbers past 1023 (`jofents`): on a server whose `getinfo` offers them, SJK
+  asks for them and reads gamestates, snapshots and demos with 11-bit entity numbers;
+  every other server is joined exactly as before.
 
 Blackwolf1337 ([Blackwolf1337](https://github.com/Blackwolf1337)), contributor, has 3 pull
 requests merged into SJK
@@ -1260,7 +1263,7 @@ Blackwolf's VisionJK rebuild of the JA+ 2.4 B7 server module from its Linux bina
 `g_mod japlus`): JA+'s settings and their defaults and the `jp_cinfo` bits come from it,
 and its behaviour is ported into SJK's own code, not its source.
 
-Kushina ([kushinaSJK](https://github.com/kushinaSJK)), contributor and player, has 26 pull
+Kushina ([kushinaSJK](https://github.com/kushinaSJK)), contributor and player, has 32 pull
 requests merged into SJK
 ([all of them](https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author%3AkushinaSJK)); her
 ideas are under [Ideas](#ideas):
@@ -1325,6 +1328,18 @@ ideas are under [Ideas](#ideas):
   their own colour instead of a white disc, set by Saber glow (`r_lowFpsNightSaber`).
 - #447 `thickness <units>` on a rig `dynamic` line: strands with one keep off each other's
   bones, no closer than at rest, culled by four-bone pieces.
+- #459 the compact scoreboard's free for all, split in two halves past 37 players, stands
+  centred on the screen; the chat beside it narrows while it shows.
+- #461 a player who joins with a large model no longer has an invisible blade for the
+  players already there until they change sabers.
+- #465 SJK chat: a click on a face (or a row of the list) in the who-is-online window pins
+  that player's card, so Block, Whisper and Trade are easy to reach.
+- #464 kill feed names keep their last row of pixels with the classic HUD font
+  (`cg_classicHudFont`).
+- #463 the trade window lists every holocron and duplicate you can offer, three rows at a
+  time, with the wheel and a scrollbar.
+- #462 Collection > Kybers: the headline's "owned" moves into the breadcrumb and the
+  kinds' pills end clear of the stage's saber switch.
 
 Hormorn ([Hormorn](https://github.com/Hormorn)), contributor, has 2 pull requests merged
 into SJK ([all of them](https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author%3AHormorn)):

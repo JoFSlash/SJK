@@ -601,11 +601,12 @@ link: Slash's pull requests | https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+
 
 [Milamber]
 github: Milamber0
-role: Contributor: 4 merged pull requests
+role: Contributor: 5 merged pull requests
 did: #156 See & share nameplates, settings to review on What's new, duel bars hidden
 did: #163 No hitch when a map remaps to a missing skin
 did: #194 JoF EternalJK in SJK chat: its icon, SJK chat said in All chat on JoF servers
 did: #348 The Saber Lab: a live blade-skin lab, builder and new blade effects
+did: #466 Entity numbers past 1023 from servers that offer them (jofents)
 link: Milamber's pull requests | https://github.com/Sol-Vulpes/SJK/pulls?q=is%3Apr+author%3AMilamber0
 
 [Blackwolf1337]
@@ -622,7 +623,7 @@ link: Blackwolf1337's pull requests | https://github.com/Sol-Vulpes/SJK/pulls?q=
 
 [Kushina]
 github: kushinaSJK
-role: Contributor: 26 merged pull requests; ideas for SJK
+role: Contributor: 32 merged pull requests; ideas for SJK
 did: #373 Rig model hair and other forked chains no longer jump about
 did: #374 Rig chains: limit, clearance, layer lines and levers; a bone's middle collides
 did: #377 Rig hair and capes trail behind a running player and keep out of the arms
@@ -649,6 +650,12 @@ did: #455 Feat medals show their pictures, their names centred
 did: #454 The ground HUD keeps the classic HUD away in the drone and on death
 did: #453 Low FPS Night: a soft saber glow and a Saber glow slider
 did: #447 Rig chains with a thickness keep off each other
+did: #459 A compact free for all scoreboard split in two halves stands centred
+did: #461 A joiner's blade no longer stays invisible until they change sabers
+did: #465 A clicked face in the chat's online window pins its player's card
+did: #464 Kill feed names keep their last row of pixels with the classic HUD font
+did: #463 The trade window lists every own item, scrolled three rows at a time
+did: #462 Collection > Kybers: "owned" in the breadcrumb, the pills clear of the saber switch
 did: The Varykino Blossom blade: a blossom-pink blade, lavender mist, a flowering branch and blossoms shed as it swings
 did: Favourite and locked saber shaders: stars listed first, locks kept from break down and trades
 did: Plugin options as Settings switches, in place of typing a cp_pluginDisable number

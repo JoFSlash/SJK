@@ -32,12 +32,17 @@ Add each release's notes here when it is tagged (docs/sjk.md "Releases").
 -->
 ## Unreleased
 
+- SJK chat: a click on a player's face (or row) in the who-is-online window pins their card, so Block, Whisper and Trade no longer vanish while the mouse moves to them; a click anywhere off the card lets it go _(Kushina, PR #465)_
+- Kill feed (`cg_killfeed`): with the classic HUD font (`cg_classicHudFont`) the names' last row of pixels is no longer cut off _(Kushina, PR #464)_
+- Trade window: every holocron and duplicate you can offer now lists, not only the 18 most worth; three rows show at a time and the mouse wheel over them, or the thin scrollbar at their left, scrolls the rest _(Kushina, PR #463)_
+- Servers with more than 1024 entities (JoF's, once it turns them on): SJK asks for them and shows them; every other server is joined exactly as before _(Milamber)_
 - Force Throw no longer says Monitor anywhere: Settings calls its rows Force Throw sounds and Show thrown junk, the quick wheel Force Throw and Force throw, the status bar and `toy_help` Force Throw; its commands and saved settings are unchanged (hub #337) _(Sol)_
 - Chat: a typed backslash is sent again (`\o/`, `C:\games`); it was dropped from every message, whisper and team chat on the way out (hub #341) _(Sol)_
 - Session log: a chat line held behind other commands, or acknowledged by the server two seconds or more after it left, now says so, and the minute's server view line counts the packets sent a second; the intermission no longer logs false "clientthink freeze" lines (hub reports #335, #324, #336) _(Sol)_
 - Scoreboard (compact): a free for all split in two halves (past 37 players) stands centred on the screen instead of pushed to the right; the chat beside it narrows while it shows _(Kushina, PR #459)_
 - Players who join with a large model no longer have an invisible blade for the players already there until they change sabers: the sabers they spawn with, which come while their model still loads, are applied once it is on _(Kushina, PR #461)_
 - Classic scoreboard: at the end of a match it knows it is the intermission again (it read the move type held emotes use instead), so the ready marks show there and not while you hold an emote _(Sol)_
+- Collection > Kybers: the Body pill no longer runs under the 1st saber's card with two sabers or a staff. The page's "146 of 299 owned" headline moved up into the breadcrumb ("Kybers 146/299 owned"), and the line moved left into its room; the Saber pill's count is no longer cut _(Kushina, PR #462)_
 - Lagometer: `cg_lagometer 4` (Settings > HUD > Lagometer, **Bare graph**) draws the plain graph of mode 1 without its backdrop, with no numbers and no speed graph _(Kushina, PR #457)_
 - Settings > Chat: **Hide bubbles in freecam** (`cg_freecamHideBalloons`, off by default) hides every chat bubble, yours too, while your free camera (the drone) flies _(Kushina, PR #456)_
 - Feats (`cg_feats`): each medal shows its picture again, left of its name, instead of an empty space that pushed the name right; the name's capitals sit in the middle of the plate, no longer low with their feet clipped _(Kushina, PR #455)_
